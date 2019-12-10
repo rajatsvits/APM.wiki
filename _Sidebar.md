@@ -11,5 +11,5 @@
 <summary> Module 9</summary>
 <br>[[1. Retrieving data using http]]<br>[[2. Observables and reactive extensions]]<br>[[3. Promise vs Observable]]
 <br>[[4. Advantages]]<br>[[5. Sending HTTP request]]
-[comment]: <> (<br>[[6. Advantages]]<br>[[7. Advantages]])
+[//]: <> (<br>[[6. Advantages]]<br>[[7. Advantages]])
 </details>
