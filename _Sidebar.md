@@ -3,6 +3,6 @@
 [[Home]]
 
 <details>
-<summary> Product</summary>
+<summary> Module 1</summary>
 <br>[[Context]]<br>[[Product-Capability-Features]]<br>[[Roadmap]]
 </details>
