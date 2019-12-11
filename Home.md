@@ -1,6 +1,7 @@
 Welcome to the StockService wiki Home!
 
 ### Important 
+<br>[[Application Architecture ]]
 <br>[[1. Must know]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Sending HTTP request]]
 
 ### Module 1-3
