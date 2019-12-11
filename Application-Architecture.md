@@ -1,0 +1,1 @@
+![Application Architecture ](https://github.com/rajatsvits/APM/blob/master/Images/Screenshot%202019-11-21%20at%2011.39.06%20AM.png)
