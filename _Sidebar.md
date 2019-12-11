@@ -4,7 +4,7 @@
 
 <details>
 <summary> Important </summary>
-<br>[[1. Must know]]<br>[[2. Definations]]<br>[[3. References]]<br>[[4. Advantages]]<br>[[5. Sending HTTP request]]
+<br>[[1. Must know]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Advantages]]<br>[[5. Sending HTTP request]]
 </details>
 
 <details>
