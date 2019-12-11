@@ -5,7 +5,7 @@ Welcome to the StockService wiki Home!
 
 ### Module 1-3
 <br>[[1. Boiler Plate File]]<br>[[2. Version]]<br>[[3. Advantages]]<br>[[4. File in ES2015 and import to angular]]
-<br>[[5. Sending HTTP request]]
+<br>[[5. Angular Module]]
 <br>[[6. Sending An Http response]]<br>[[7. Advantages]])
 
 ### Module 4</summary>
