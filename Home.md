@@ -12,7 +12,7 @@ Welcome to the StockService wiki Home!
 ### Module 4</summary>
 <br>[[7. M4 Overview]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
 <br>[[11. Importing what we need]]<br>[[12. Bootstrapping Our App Component]]
-<br>[[13. SPA(Single Page application)]]<br>[[7. Advantages]])
+<br>[[13. SPA(Single Page application)]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
 
 
 ### Module 9</summary>
