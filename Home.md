@@ -18,4 +18,9 @@ Welcome to the StockService wiki Home!
 ### Module 9</summary>
 <br>[[1. Retrieving data using http]]<br>[[2. Observables and reactive extensions]]<br>[[3. Promise vs Observable]]
 <br>[[4. Advantages]]<br>[[5. Sending HTTP request]]
+<br>[[6. Sending An Http response]]<br>[[7. Advantages]]
+
+### Module 10</summary>
+<br>[[46. Retrieving data using http]]<br>[[47. Observables and reactive extensions]]<br>[[50. Sending An Http response]]
+<br>[[51. Exception handling]]<br>[[52. Subscribing to an observable]]
 <br>[[6. Sending An Http response]]<br>[[7. Advantages]])
