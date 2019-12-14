@@ -22,5 +22,5 @@ Welcome to the StockService wiki Home!
 
 ### Module 10</summary>
 <br>[[46. Retrieving data using http]]<br>[[47. Observables and reactive extensions]]<br>[[48. Promise vs Observable]]<br>[[49. Sending HTTP request]]<br>[[50. Sending An Http response]]
-<br>[[51. Exception handling]]<br>[[52. Subscribing to an observable]]
+<br>[[51. Exception handling]]<br>[[52. Subscribing to an observable]]<br>[[53. Checklist]]
 
