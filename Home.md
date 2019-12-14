@@ -24,3 +24,7 @@ Welcome to the StockService wiki Home!
 <br>[[46. Retrieving data using http]]<br>[[47. Observables and reactive extensions]]<br>[[48. Promise vs Observable]]<br>[[49. Sending HTTP request]]<br>[[50. Sending An Http response]]
 <br>[[51. Exception handling]]<br>[[52. Subscribing to an observable]]<br>[[53. Checklist]]
 
+### Module 11</summary>
+<br>[[54. Introduction to routing]]<br>[[55. How routing works]]<br>[[48. Promise vs Observable]]<br>[[49. Sending HTTP request]]<br>[[50. Sending An Http response]]
+<br>[[51. Exception handling]]<br>[[52. Subscribing to an observable]]<br>[[53. Checklist]]
+
