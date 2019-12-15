@@ -27,3 +27,5 @@ Welcome to the StockService wiki Home!
 ### Module 11</summary>
 <br>[[54. Introduction to routing]]<br>[[55. How routing works]]<br>[[56. Configure routing]]<br>[[57. Checklist]]
 
+### Module 12</summary>
+<br>[[58. M12 Overview]]<br>[[59. Passing the parameter]]<br>[[60. Protecting routes with guards]]<br>[[61. Checklist]]
