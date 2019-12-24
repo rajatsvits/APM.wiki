@@ -2,7 +2,7 @@ Welcome to the StockService wiki Home!
 
 ### Important 
 <br>[[Application Architecture ]]
-<br>[[1. Must know]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Sending HTTP request]]
+<br>[[1. Must know]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
 
 ### Module 1-3
 <br>[[1. Boiler Plate File]]<br>[[2. Version]]<br>[[3. Advantages]]<br>[[4. File in ES2015 and import to angular]]
