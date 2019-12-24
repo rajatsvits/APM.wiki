@@ -29,3 +29,8 @@ Welcome to the StockService wiki Home!
 
 ### Module 12</summary>
 <br>[[58. M12 Overview]]<br>[[59. Passing the parameter]]<br>[[60. Protecting routes with guards]]<br>[[61. Checklist]]
+
+### Module 13</summary>
+<br>[[1. M13 Overview]]<br>[[2. Angular Module]]<br>[[3. Bootstrap]]
+<br>[[4. Declaration Array]]<br>[[5. Provider Array]]
+<br>[[6. Checklist]]
