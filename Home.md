@@ -1,4 +1,4 @@
-Welcome to the StockService wiki Home!
+Welcome to the Rajat Angular wiki Home!
 
 ### Important 
 <br>[[Application Architecture ]]
